@@ -1,0 +1,13 @@
+{
+  "name": "prompt-optimizer-marketplace",
+  "owner": { "name": "prompt-optimizer contributors" },
+  "description": "Marketplace for the Prompt Optimizer skill.",
+  "plugins": [
+    {
+      "name": "prompt-optimizer",
+      "source": "./",
+      "description": "Rewrites a rough prompt into an optimized prompt for a chosen AI model, grounded in official prompting guides.",
+      "category": "productivity"
+    }
+  ]
+}

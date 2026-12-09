@@ -1,0 +1,9 @@
+{
+  "name": "prompt-optimizer",
+  "displayName": "Prompt Optimizer",
+  "version": "1.0.0",
+  "description": "Rewrites a rough prompt into an optimized prompt for Claude, ChatGPT, Gemini, Llama, Mistral or Copilot, grounded in the vendors' official prompting guides.",
+  "author": { "name": "prompt-optimizer contributors" },
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "rewrite", "chatgpt", "gemini", "claude"]
+}
